@@ -1,0 +1,153 @@
+/* Fondo general */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #e8f0fe; /* color suave */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  margin: 0;
+}
+
+/* Título */
+h1 {
+  color: #1a73e8;
+  font-size: 2.2rem;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Sección de agregar tarea */
+#agregarTarea {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  width: 100%;
+  max-width: 650px;
+  justify-content: center;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s;
+}
+
+input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 5px rgba(26, 115, 232, 0.4);
+}
+
+button {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #1a73e8;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: #155ab6;
+}
+
+/* Contenedor tabla */
+.tabla-container {
+  width: 100%;
+  max-width: 100%; /* usar todo el ancho de la pantalla */
+  overflow-x: auto;
+  padding: 0 20px; /* un poco de margen lateral */
+  box-sizing: border-box;
+}
+
+/* Tabla */
+table {
+  width: 95%; /* ocupa más espacio */
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  table-layout: fixed; /* fija anchos de columnas */
+  margin: auto;
+}
+
+thead {
+  background: #1a73e8;
+  color: white;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+  word-wrap: break-word; /* permite cortar texto largo */
+}
+
+/* Líneas solo horizontales */
+tr {
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  font-weight: 600;
+}
+
+td {
+  font-size: 0.95rem;
+}
+
+/* Ajustes de anchos de columnas */
+th:nth-child(1), td:nth-child(1) { /* ID */
+  width: 60px;
+}
+
+th:nth-child(2), td:nth-child(2) { /* Título */
+  width: 180px;
+}
+
+th:nth-child(3), td:nth-child(3) { /* Descripción */
+  width: 250px;
+}
+
+th:nth-child(4), td:nth-child(4) { /* Estado */
+  width: 120px;
+}
+
+th:nth-child(5), td:nth-child(5), /* Fecha creación */
+th:nth-child(6), td:nth-child(6) { /* Fecha actualización */
+  width: 170px;
+  white-space: nowrap; /* siempre en una sola línea */
+}
+
+th:nth-child(7), td:nth-child(7) { /* Acciones */
+  width: 160px;
+}
+
+/* Estado */
+.pendiente {
+  color: #FFA500; /* Naranja */
+  font-weight: bold;
+}
+
+.completada {
+  color: #28a745; /* Verde */
+  font-weight: bold;
+}
+
+/* Acciones: botones siempre alineados */
+td:last-child {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+td:last-child button {
+  flex-shrink: 0;
+}
